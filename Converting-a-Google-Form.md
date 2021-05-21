@@ -29,9 +29,11 @@ function getListOfFields() {
 The function will loop through every [Item](https://developers.google.com/apps-script/reference/forms/item) on the form and produce a reusable output.
 
 
-If you have a particularly long form the above function may truncate your output. With longer forms try the same function but with the output mapping over the types in the form.
 
 ### For longer forms
+
+If you have a particularly long form the above function may truncate your output. With longer forms try the same function but with the output mapping over the types in the form.
+
 ```
 const types = form.getItems().map(item => ({
     label: item.getTitle(),
@@ -44,6 +46,7 @@ const types = form.getItems().map(item => ({
   types.map(type =>{console.log(JSON.stringify(type))})
 }
 ```
+
 
 Copy and paste the JSON that gets logged to the console into `/jobs/input.json`. 
 
