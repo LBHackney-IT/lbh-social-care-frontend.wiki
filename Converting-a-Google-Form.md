@@ -1,4 +1,4 @@
-In order to retrieve all question data from a google form you will need to use Google App Script [Google App Script](https://script.google.com):. 
+In order to retrieve all question data from a google form you will need to use [Google App Script](https://script.google.com). 
 
 Start a new project in App Script, remove all boilerplate code and paste in function below
 
