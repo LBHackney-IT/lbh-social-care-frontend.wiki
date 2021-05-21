@@ -7,6 +7,7 @@ Replace "ID OF GOOGLE FORM HERE" with the id found in the url of your google for
 are running the function from an account that has edit access to the form you're trying to convert.
 
 
+### For most forms
 ```
 function getListOfFields() {
   const form = FormApp.openById("ID OF GOOGLE FORM HERE")
@@ -30,6 +31,7 @@ The function will loop through every [Item](https://developers.google.com/apps-s
 
 If you have a particularly long form the above function may truncate your output. With longer forms try the same function but with the output mapping over the types in the form.
 
+### For longer forms
 ```
 const types = form.getItems().map(item => ({
     label: item.getTitle(),
