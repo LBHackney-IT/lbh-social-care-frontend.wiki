@@ -2,9 +2,9 @@ In order to retrieve all question data from a google form you will need to use [
 
 Start a new project in App Script, remove all boilerplate code and paste in the function below
 
-Replace "ID OF GOOGLE FORM HERE" with the id found in the url of your google form. You also need to make sure you are running the function 
+Replace "ID OF GOOGLE FORM HERE" with the id found in the url of your google form. You also need to make sure you
 
-from an account that has edit access to the form you're trying to convert.
+are running the function from an account that has edit access to the form you're trying to convert.
 
 
 ```
