@@ -1,4 +1,11 @@
-Run a function like this in [Google App Script](https://script.google.com):
+In order to retrieve all question data from a google form you will need to use Google App Script [Google App Script](https://script.google.com):. 
+
+Start a new project in App Script, remove all boilerplate code and paste in function below
+
+Replace "ID OF GOOGLE FORM HERE" with the id found in the url of your google form. You also need to make sure you are running the function 
+
+from an account that has edit access to the form you're trying to convert.
+
 
 ```
 function getListOfFields() {
@@ -17,9 +24,23 @@ function getListOfFields() {
 }
 ```
 
-You need to run the function from an account that has edit access to the form you're trying to convert.
 
 The function will loop through every [Item](https://developers.google.com/apps-script/reference/forms/item) on the form and produce a reusable output.
+
+
+If you have a particularly long form the above function may truncate your output. With longer forms try the same function but with the outout mapping over the types in the form.
+```
+const types = form.getItems().map(item => ({
+    label: item.getTitle(),
+    hint: item.getHelpText(),
+    type: item.getType().toString(),
+    choices: item.getType() === FormApp.ItemType.MULTIPLE_CHOICE && item.asMultipleChoiceItem()
+      .getChoices()
+      .map(choice => choice.getValue())
+  }))
+  types.map(type =>{console.log(JSON.stringify(type))})
+}
+```
 
 Copy and paste the JSON that gets logged to the console into `/jobs/input.json`.
 
