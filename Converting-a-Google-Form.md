@@ -45,7 +45,7 @@ const types = form.getItems().map(item => ({
 
 Copy and paste the JSON that gets logged to the console into `/jobs/input.json`. 
 
-If you ran the second function for along form you will need to replace all of the timestamp info that appears in the output eg '1:25:42 PM	Info' and format the output as json. 
+If you ran the second function for a long form you will need to replace all of the timestamp info that appears in the output eg '1:25:42 PM	Info' and format the output as json. 
 
 Run `npm run transform-google-form` and paste `/jobs/output.json` into the correct spot in `config/forms.ts`.
 
