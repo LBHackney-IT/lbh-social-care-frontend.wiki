@@ -48,8 +48,28 @@ const pullOutSteps = (allFields) => {
   let newArray = [];
   let currentStep = 0;
 
+  // 1. handle very first field
+  const firstField = allFields[0]
+
+  if (firstField.type === 'PAGE_BREAK') {
+    newArray.push({
+      id: slugify(firstField.label).replace('.', ')'),
+      name: firstField.label,
+      fields: [],
+    });
+    allFields.shift()
+  } else {
+    newArray.push({
+      id: 'first-step',
+      name: 'First step',
+      fields: [],
+    });
+  }
+
+  // 2. handle subsequent fields
   allFields.forEach((field) => {
-    if (field.type === !field[0] && 'PAGE_BREAK') {
+    if (field.type === 'PAGE_BREAK') {
+      console.log("PAGE PREAK")
       currentStep++;
       newArray.push({
         id: slugify(field.label).replace('.', ')'),
@@ -57,15 +77,7 @@ const pullOutSteps = (allFields) => {
         fields: [],
       });
     } else {
-      if (newArray.length !== 0) {
         newArray[currentStep].fields.push(field);
-      } else {
-        newArray.push({
-          id: 'first-step',
-          name: 'First step',
-          fields: [field],
-        });
-      }
     }
   });
 
@@ -112,4 +124,6 @@ const transform = async (rawFields, formName) => {
     console.error(e);
   }
 };
+
+
 ```
