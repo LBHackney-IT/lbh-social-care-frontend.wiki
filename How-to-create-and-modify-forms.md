@@ -4,6 +4,7 @@ Forms are defined in `/config/flexibleForms`.
 
 A form consists of:
 
+- **themes**, which group steps together
 - **steps**, which group fields together into sections that users can complete in any order from a common task list
 - **fields**, must have a question and input type (text, textarea, radio buttons, checkboxes and so on). You can also define custom error messages, hint text, whether the field should show up conditionally and similar
 - **subfields**, which are only relevant for repeater group fields
