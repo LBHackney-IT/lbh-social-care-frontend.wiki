@@ -48,7 +48,7 @@ At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care
 
 The goal is to make it possible for non-developers to edit forms with a headless CMS like Contentful or WordPress. We would use the API of one of these tools to recieve source JSON describing the possible forms and convert it to the needed format.
 
-We've also written a script [convert Google Forms](https://github.com/LBHackney-IT/social-care-recording/wiki/Converting-a-Google-Form) in one step.
+We've also written a script [convert Google Forms](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Converting-a-Google-Form) in one step.
 
 ## Storing answers
 
