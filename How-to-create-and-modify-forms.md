@@ -1,6 +1,6 @@
 This app can be thought of as a flexible, generic form builder.
 
-Forms are defined in the data file `/config/forms.ts`.
+Forms are defined in `/config/flexibleForms`.
 
 A form consists of:
 
