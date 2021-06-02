@@ -3,7 +3,8 @@ In order to retrieve all question data from a google form you will need to use [
 1. Start a new project and remove all boilerplate code.
 2. Paste in [this script](#script-reference), which will fetch and transform a Google Form and save the output to a JSON file in your Google Drive.
 3. Replace "YOUR_FORM_ID_HERE" with the id found in the url of your google form. You'll need to run the function from an account that has edit access to the form you're trying to convert.
-4. Paste `output.json` into `/config/flexibleForms` with a sensible name and make sure it's imported in `/config/flexibleForms/index.ts`.
+4. Paste `output.json` into `/config/flexibleForms` as a typescript file with a default export and make sure it's imported in `/config/flexibleForms/index.ts`.
+5. Annotate each step in the form with themes, so that the task list can be correctly generated.
 
 Double-check that there are no dots in the generated field IDs - these have [special meaning in Formik](https://formik.org/docs/guides/arrays#nested-objects).
 
