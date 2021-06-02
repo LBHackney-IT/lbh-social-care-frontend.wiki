@@ -20,6 +20,7 @@ A very simple form might look like:
   steps: [
     {
       id: "example-section",
+      theme: "Example theme",
       name: "Example section",
       fields: [
         {
