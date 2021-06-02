@@ -70,7 +70,6 @@ const pullOutSteps = (allFields) => {
   // 2. handle subsequent fields
   allFields.forEach((field) => {
     if (field.type === 'PAGE_BREAK') {
-      console.log("PAGE PREAK")
       currentStep++;
       newArray.push({
         id: slugify(field.label).replace('.', ')'),
