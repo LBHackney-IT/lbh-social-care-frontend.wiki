@@ -24,12 +24,7 @@ function fetchAndTransform() {
     label: item.getTitle(),
     hint: item.getHelpText(),
     type: item.getType().toString(),
-    choices: item.getType() === FormApp.ItemType.MULTIPLE_CHOICE && item.asMultipleChoiceItem()
-      .getChoices()
-      .map(choice => choice.getValue()),
-    choices: item.getType() === FormApp.ItemType.LIST && item.asListItem()
-      .getChoices()
-      .map(choice => choice.getValue())
+    choices: getChoices(item)
   }))
 
   transform(rawFields, form.getTitle())
@@ -44,6 +39,21 @@ const supportedInputTypes = {
   DATE: 'date',
   LIST: 'select'
 };
+
+// grab choices for each supported field type
+const getChoices = (item) => {
+    if(item.getType() === FormApp.ItemType.MULTIPLE_CHOICE)
+    return item.asMultipleChoiceItem()
+      .getChoices()
+      .map(choice => choice.getValue())
+
+    if(item.getType() === FormApp.ItemType.LIST)
+      return item.asListItem()
+      .getChoices()
+      .map(choice => choice.getValue())
+
+    return null
+}
 
 // convert questions into a string suitable as an id
 const slugify = (string) => string.toLowerCase().replace(/[^a-zA-Z0-9 ]/g, "").replace(/\s/g, "-")
@@ -128,4 +138,5 @@ const transform = async (rawFields, formName) => {
     console.error(e);
   }
 };
+
 ```
