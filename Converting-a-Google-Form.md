@@ -26,6 +26,9 @@ function fetchAndTransform() {
     type: item.getType().toString(),
     choices: item.getType() === FormApp.ItemType.MULTIPLE_CHOICE && item.asMultipleChoiceItem()
       .getChoices()
+      .map(choice => choice.getValue()),
+    choices: item.getType() === FormApp.ItemType.LIST && item.asListItem()
+      .getChoices()
       .map(choice => choice.getValue())
   }))
 
@@ -39,6 +42,7 @@ const supportedInputTypes = {
   MULTIPLE_CHOICE: 'radios',
   DATETIME: 'date',
   DATE: 'date',
+  LIST: 'select'
 };
 
 // convert questions into a string suitable as an id
@@ -119,11 +123,9 @@ const transform = async (rawFields, formName) => {
 
     DriveApp.createFile('output.json', JSON.stringify(form, null, 2))
 
-    console.log(`Form '${formName}' successfully transformed and saved to Google Drive as 'output.json'`)
+    console.log(`✅ Form '${formName}' successfully transformed and saved to Google Drive as 'output.json'`)
   } catch (e) {
     console.error(e);
   }
 };
-
-
 ```
