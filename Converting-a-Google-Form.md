@@ -10,6 +10,17 @@ Double-check that there are no dots in the generated field IDs - these have [spe
 
 Easy peasy!
 
+## Supported fields
+
+Google Forms supports some functionality that we do not. This script will import:
+
+- Short answer
+- Paragraph
+- Multiple choice
+- Checkboxes
+- Drop-down
+- Date
+- Time
 
 ## Script reference
 
@@ -35,6 +46,7 @@ const supportedInputTypes = {
   TEXT: 'text',
   PARAGRAPH_TEXT: 'textarea',
   MULTIPLE_CHOICE: 'radios',
+  CHECKBOX: 'checkboxes',
   DATETIME: 'date',
   DATE: 'date',
   LIST: 'select'
@@ -49,6 +61,11 @@ const getChoices = (item) => {
 
     if(item.getType() === FormApp.ItemType.LIST)
       return item.asListItem()
+      .getChoices()
+      .map(choice => choice.getValue())
+
+    if(item.getType() === FormApp.ItemType.CHECKBOX)
+      return item.asCheckboxItem()
       .getChoices()
       .map(choice => choice.getValue())
 
@@ -138,5 +155,7 @@ const transform = async (rawFields, formName) => {
     console.error(e);
   }
 };
+
+
 
 ```
