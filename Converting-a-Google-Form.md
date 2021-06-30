@@ -5,29 +5,8 @@ In order to retrieve all question data from a google form you will need to use [
 3. Replace "YOUR_FORM_ID_HERE" with the id found in the url of your google form. You'll need to run the function from an account that has edit access to the form you're trying to convert.
 4. Paste `output.json` into `/data/flexibleForms` as a typescript file with a default export and make sure it's exported by `/config/flexibleForms/index.ts`. Rename output.json to the nameOfFile.ts .
 5. Add import { Form } from './forms.types'; at the top of your file.
-6. The content of the file needs to surrounded with a an object.  You will also need to remove the "" from each line. For example: 
+6. The content of the file needs to surrounded with a an object.  For example: const form: Form = {} 
 7. You will need to add themes so that your form To do list is broken into sections/themes.
-8. You will need to remove the "" from each line. Your finished form should look similar to this:
-
-      ```const form: Form = {```
-      ```id: 'face-overview-assessment-social-care',```
-      ```name: 'FACE Overview Assessment (Social Care)',```
-      ```steps: [```
-        ```{```
-          ```id: 'introduction',```
-          ```name: 'Introduction',```
-          ```theme: 'About you',```
-          ```fields: [```
-            ```{```
-              ```id: 'age-band-at-time-of-assessment',```
-              ```question: 'Age band at time of assessment',```
-              ```hint: '',```
-              ```type: 'radios',```
-              ```choices: [```
-                ```{```
-                  ```value: '18-to-64',```
-                  ```label: '18 to 64',```
-                ```},```
 5. Annotate each step in the form with themes, so that the task list can be correctly generated.
 
 Double-check that there are no dots in the generated field IDs - these have [special meaning in Formik]. 
