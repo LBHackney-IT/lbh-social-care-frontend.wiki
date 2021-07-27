@@ -4,7 +4,7 @@ As a bonus, we can also grab google-generated preview images, where they exist, 
 
 See Google's reference for the [Sheets](https://developers.google.com/apps-script/reference/spreadsheet?hl=en) and [Drive](https://developers.google.com/apps-script/reference/drive?hl=en) services for more ideas.
 
-```
+```js
 const SHEET_ID = 'ADD_GOOGLE_FORM_RESPONSE_SHEET_ID_HERE'
 
 const start = () => {
