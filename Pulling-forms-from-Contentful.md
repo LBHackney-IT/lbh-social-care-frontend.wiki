@@ -1,4 +1,4 @@
-We can ingest flexible forms from [Contentful](https://contentful.com).
+We can ingest [flexible forms](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/How-to-create-and-modify-forms) from [Contentful](https://contentful.com).
 
 This is good because:
 - Non-developers can use Contentful
