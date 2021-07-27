@@ -11,7 +11,7 @@ It's agnostic about how data is consumed, has a friendly API and a generous free
 
 It is possible to export the content models defined in a Contentful account if we want to change accounts in the future.
 
-## How?
+## Ingesting forms
 
 We have a Contentful account configured to roughly match the data schema of our forms.
 
