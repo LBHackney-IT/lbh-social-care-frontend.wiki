@@ -9,6 +9,8 @@ This is good because:
 
 It's agnostic about how data is consumed, has a friendly API and a generous free tier.
 
+It is possible to export the content models defined in a Contentful account if we want to change accounts in the future.
+
 ## How?
 
 First, generate an access token for the [content delivery API](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication), and add the following to your `.env` file:
