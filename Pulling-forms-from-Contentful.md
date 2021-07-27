@@ -13,6 +13,8 @@ It is possible to export the content models defined in a Contentful account if w
 
 ## How?
 
+We have a Contentful account configured to roughly match the data schema of our forms.
+
 First, generate an access token for the [content delivery API](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication), and add the following to your `.env` file:
 
 ```
@@ -27,3 +29,4 @@ The file `data/flexibleForms/contentfulForms.ts` will be regenerated, which you 
 
 It's important to **publish** all the themes, steps and fields in a form before trying to ingest it. If a form references draft entries, it will not be correctly imported.
 
+Some advanced form settings, like canonical URLs or complex defaults (eg. calculating the current date) cannot be specified using Contentful's interface. In these situations it's probably best to pull the form in as a one-off and then make hardcoded changes.
