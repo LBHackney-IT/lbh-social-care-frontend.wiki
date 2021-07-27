@@ -29,4 +29,4 @@ The file `data/flexibleForms/contentfulForms.ts` will be regenerated, which you 
 
 It's important to **publish** all the themes, steps and fields in a form before trying to ingest it. If a form references draft entries, it will not be correctly imported.
 
-Some advanced form settings, like canonical URLs or complex defaults (eg. calculating the current date) cannot be specified using Contentful's interface. In these situations it's probably best to pull the form in as a one-off and then make hardcoded changes.
+Some advanced form settings, like canonical URLs or complex defaults (like calculating the current date) cannot be specified using Contentful's interface. In these situations it's probably best to pull the form in as a one-off and then make hardcoded changes.
