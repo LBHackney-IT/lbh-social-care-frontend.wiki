@@ -44,11 +44,11 @@ This functionality builds on what's available in the [core social care frontend]
 
 ## Building forms from other data sources
 
-At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
+- We've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
 
-It's also possible to [ingest forms from Contentful](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Pulling-forms-from-Contentful).
+- It's also possible to [ingest forms from Contentful](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Pulling-forms-from-Contentful).
 
-We've also written a script [convert Google Forms](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Converting-a-Google-Form) in one step.
+- We've also written a script [convert Google Forms](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Converting-a-Google-Form) in one step.
 
 ## Storing answers
 
