@@ -15,7 +15,7 @@ CONTENTFUL_ACCESS_TOKEN
 ```
 Then, run `npm run contentful:import` to pull in every form defined on Contentful.
 
-A new file, `data/flexibleForms/contentfulForms.ts` will be generated, which you can then save, commit and use immediately.
+The file `data/flexibleForms/contentfulForms.ts` will be regenerated, which you can then save, commit and use immediately.
 
 ## Known issues
 
