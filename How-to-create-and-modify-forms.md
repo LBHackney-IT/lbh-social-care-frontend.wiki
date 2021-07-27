@@ -46,7 +46,7 @@ This functionality builds on what's available in the [core social care frontend]
 
 At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
 
-The goal is to make it possible for non-developers to edit forms with a headless CMS like Contentful or WordPress. We would use the API of one of these tools to recieve source JSON describing the possible forms and convert it to the needed format.
+It's also possible to [ingest forms from Contentful](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Pulling-forms-from-Contentful).
 
 We've also written a script [convert Google Forms](https://github.com/LBHackney-IT/lbh-social-care-frontend/wiki/Converting-a-Google-Form) in one step.
 
