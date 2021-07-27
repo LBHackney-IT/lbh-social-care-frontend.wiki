@@ -5,6 +5,10 @@ This is good because:
 - Designers can more rapidly iterate on forms without having to wait for developers
 - Contentful makes it easy to re-use fields, steps or entire themes across forms, minimising duplication
 
+## Why Contentful?
+
+It's agnostic about how data is consumed, has a friendly API and a generous free tier.
+
 ## How?
 
 First, generate an access token for the [content delivery API](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication), and add the following to your `.env` file:
